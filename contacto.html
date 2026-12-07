@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto · Raíces de Yucatán</title>
+<meta name="description" content="Escríbenos sobre plantas, talleres o colaboraciones.">
+<meta name="theme-color" content="#2F4A2B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M52 8C26 8 10 22 10 42c0 4 1 8 3 11 3-12 12-22 26-28-10 8-16 17-19 30 3 2 6 3 10 3 20 0 30-18 30-50z' fill='%234F7942'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M52 8C26 8 10 22 10 42c0 4 1 8 3 11 3-12 12-22 26-28-10 8-16 17-19 30 3 2 6 3 10 3 20 0 30-18 30-50z" fill="#A3B88C"/><path d="M13 53c3-12 12-22 26-28" stroke="#F3EBDD" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Raíces de Yucatán</span></a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="blog.html">Blog</a></li><li><a href="newsletter.html">Newsletter</a></li><li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li></ul></nav>
+  </div>
+</header>
+<main>
+
+<section class="heroe heroe-pagina">
+  <div class="contenedor"><h1>Contacto</h1><p>¿Tienes una duda, una planta que identificar o quieres colaborar? Escríbenos.</p></div>
+</section>
+<section class="seccion">
+  <div class="contenedor dos-col">
+    <div>
+      <h2>Hablemos</h2>
+      <p>Respondemos en un plazo de 3 a 5 días hábiles. Si preguntas por el uso medicinal de una planta, recuerda que no damos consejo médico.</p>
+      <div class="tarjeta"><h3>Ideas de colaboración</h3><ul class="lista-check"><li>Talleres y charlas en escuelas</li><li>Jornadas de reforestación</li><li>Saberes de tu comunidad para el blog</li></ul></div>
+    </div>
+    <form class="formulario" data-endpoint="https://formspree.io/f/TU_ID_AQUI" data-exito="¡Mensaje enviado! Te responderemos pronto." novalidate>
+      <input type="hidden" name="_subject" value="Nuevo mensaje desde el sitio">
+      <div class="campo"><label for="c-nombre">Nombre</label><input type="text" id="c-nombre" name="nombre" required autocomplete="name"></div>
+      <div class="campo"><label for="c-correo">Correo electrónico</label><input type="email" id="c-correo" name="email" required autocomplete="email"></div>
+      <div class="campo"><label for="c-asunto">Asunto</label>
+        <select id="c-asunto" name="asunto">
+          <option>Pregunta general</option>
+          <option>Identificar una planta</option>
+          <option>Colaboración o taller</option>
+          <option>Compartir un saber tradicional</option>
+        </select></div>
+      <div class="campo"><label for="c-mensaje">Mensaje</label><textarea id="c-mensaje" name="mensaje" required></textarea></div>
+      <div class="honeypot" aria-hidden="true"><label>No llenar<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn" type="submit">Enviar mensaje</button>
+      <div class="mensaje-form" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong style="font-family:Georgia,serif;font-size:1.2rem">Raíces de Yucatán</strong>
+        <p>Herbolaria y vegetación de la península, al servicio del ODS 15: Vida de ecosistemas terrestres.</p>
+      </div>
+      <div>
+        <strong>Explora</strong>
+        <ul><li><a href="index.html">Inicio</a></li><li><a href="blog.html">Blog</a></li><li><a href="newsletter.html">Newsletter</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+      </div>
+      <div>
+        <strong>Recursos</strong>
+        <ul>
+          <li><a href="https://sdgs.un.org/es/goals/goal15" target="_blank" rel="noopener">ODS 15 (ONU)</a></li>
+          <li><a href="https://www.gob.mx/conanp" target="_blank" rel="noopener">CONANP México</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>© <span id="anio">2026</span> Raíces de Yucatán · Contenido informativo, no sustituye la consulta médica.</small>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

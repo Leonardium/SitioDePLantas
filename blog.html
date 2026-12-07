@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Raíces de Yucatán</title>
+<meta name="description" content="Blog sobre plantas, herbolaria y ecosistemas de Yucatán. Lee y comenta.">
+<meta name="theme-color" content="#2F4A2B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M52 8C26 8 10 22 10 42c0 4 1 8 3 11 3-12 12-22 26-28-10 8-16 17-19 30 3 2 6 3 10 3 20 0 30-18 30-50z' fill='%234F7942'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M52 8C26 8 10 22 10 42c0 4 1 8 3 11 3-12 12-22 26-28-10 8-16 17-19 30 3 2 6 3 10 3 20 0 30-18 30-50z" fill="#A3B88C"/><path d="M13 53c3-12 12-22 26-28" stroke="#F3EBDD" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Raíces de Yucatán</span></a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="blog.html" class="activo" aria-current="page">Blog</a></li><li><a href="newsletter.html">Newsletter</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+  </div>
+</header>
+<main>
+
+<section class="heroe heroe-pagina">
+  <div class="contenedor"><h1>Blog</h1><p>Historias, guías y conversaciones sobre las plantas de Yucatán. Lee, comenta y comparte tus saberes.</p></div>
+</section>
+<section class="seccion">
+  <div class="contenedor" style="max-width:820px">
+    <div class="herramientas">
+      <div class="filtros" role="group" aria-label="Filtrar por categoría">
+        <button class="filtro activo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="herbolaria">Herbolaria</button>
+        <button class="filtro" data-filtro="ecosistemas">Ecosistemas</button>
+        <button class="filtro" data-filtro="accion">Acción</button>
+      </div>
+      <input class="buscador" id="buscador" type="search" placeholder="Buscar planta o tema…" aria-label="Buscar en el blog">
+    </div>
+    
+<article class="entrada" data-id="chaya" data-categoria="herbolaria">
+  <div class="meta"><span class="chip">Herbolaria</span>2 de diciembre de 2026</div>
+  <h2>Chaya: la “espinaca maya” y cómo prepararla bien</h2>
+  <p>Nutritiva, versátil y presente en casi todos los patios de Yucatán. Pero hay una regla de oro: nunca se come cruda.</p>
+  <details>
+    <summary>Leer artículo completo</summary>
+    <div class="cuerpo"><p>La chaya (<em>Cnidoscolus aconitifolius</em>) es un arbusto de crecimiento rápido que se propaga fácilmente por esquejes. Sus hojas se usan en tamales (como el chaya-mus), en huevos revueltos, en salsas y en agua fresca con limón.</p>
+  <p><strong>La regla de oro:</strong> las hojas deben cocerse antes de consumirse. Crudas contienen compuestos cianogénicos que pueden causar malestar. Hervirlas unos 15 a 20 minutos es la práctica habitual, y se recomienda usar ollas que no sean de aluminio.</p>
+  <ul><li>Poda con guantes: la savia puede irritar algunas pieles.</li><li>Puedes cosechar hojas sin dañar la planta si dejas varias ramas.</li><li>Es una gran opción para un huerto nativo de bajo consumo de agua.</li></ul></div>
+  </details>
+  <div class="pie-entrada">
+    <button class="like" type="button" aria-pressed="false">🌱 Me gusta · <span class="num-likes">12</span></button>
+    <span class="meta" style="margin:0">💬 <span class="num-comentarios">0</span> comentarios</span>
+  </div>
+  <div class="comentarios">
+    <div class="lista-comentarios"></div>
+    <form class="form-comentario" style="margin-top:.8rem">
+      <div class="campo"><label for="n-chaya">Tu nombre</label><input type="text" id="n-chaya" name="nombre" maxlength="40" required></div>
+      <div class="campo"><label for="t-chaya">Tu comentario</label><textarea id="t-chaya" name="texto" style="min-height:90px" maxlength="600" required></textarea></div>
+      <button class="btn" type="submit">Comentar</button>
+    </form>
+  </div>
+</article>
+<article class="entrada" data-id="chechen" data-categoria="herbolaria">
+  <div class="meta"><span class="chip">Herbolaria</span>25 de noviembre de 2026</div>
+  <h2>Chechén y chaká: el árbol que irrita y su vecino</h2>
+  <p>Una de las parejas botánicas más famosas de la selva yucateca y una advertencia útil para tus caminatas.</p>
+  <details>
+    <summary>Leer artículo completo</summary>
+    <div class="cuerpo"><p>El chechén (<em>Metopium brownei</em>) es un árbol cuya savia puede producir una dermatitis fuerte al contacto con la piel. Es común en selva baja y mediana, y conviene reconocerlo antes de caminar por el monte.</p>
+  <p>La tradición popular dice que el chaká (<em>Bursera simaruba</em>), de corteza rojiza que se descama, suele crecer cerca. Se le atribuyen usos como remedio para la irritación causada por el chechén, y también es una especie valiosa para restaurar áreas degradadas.</p>
+  <p>Son saberes de transmisión oral y no sustituyen la atención médica: si tienes una reacción intensa, acude a un servicio de salud.</p>
+  <ul><li>Aprende a identificar ambos árboles con un guía local.</li><li>No cortes ni quemes chechén: la humareda también irrita.</li></ul></div>
+  </details>
+  <div class="pie-entrada">
+    <button class="like" type="button" aria-pressed="false">🌱 Me gusta · <span class="num-likes">9</span></button>
+    <span class="meta" style="margin:0">💬 <span class="num-comentarios">0</span> comentarios</span>
+  </div>
+  <div class="comentarios">
+    <div class="lista-comentarios"></div>
+    <form class="form-comentario" style="margin-top:.8rem">
+      <div class="campo"><label for="n-chechen">Tu nombre</label><input type="text" id="n-chechen" name="nombre" maxlength="40" required></div>
+      <div class="campo"><label for="t-chechen">Tu comentario</label><textarea id="t-chechen" name="texto" style="min-height:90px" maxlength="600" required></textarea></div>
+      <button class="btn" type="submit">Comentar</button>
+    </form>
+  </div>
+</article>
+<article class="entrada" data-id="meliferas" data-categoria="ecosistemas">
+  <div class="meta"><span class="chip">Ecosistemas</span>14 de noviembre de 2026</div>
+  <h2>Flores, abejas y miel: la selva en acción</h2>
+  <p>La floración de ts’iits’ilche’ y otras especies sostiene a los polinizadores y a la apicultura peninsular.</p>
+  <details>
+    <summary>Leer artículo completo</summary>
+    <div class="cuerpo"><p>Cuando florecen árboles como el ts’iits’ilche’ (<em>Gymnopodium floribundum</em>), la selva se llena de abejas. De esas flores nace una miel muy apreciada, y la actividad apícola es parte de la economía de muchas comunidades.</p>
+  <p>La meliponicultura, el cuidado de abejas nativas sin aguijón como la xunan kab (<em>Melipona beecheii</em>), es una tradición maya que hoy se revitaliza. Más selva en pie significa más alimento para los polinizadores.</p>
+  <ul><li>Compra miel a productores locales y pregunta por su origen.</li><li>Evita pesticidas en tu jardín.</li><li>Planta especies de flor nativa para dar alimento todo el año.</li></ul></div>
+  </details>
+  <div class="pie-entrada">
+    <button class="like" type="button" aria-pressed="false">🌱 Me gusta · <span class="num-likes">15</span></button>
+    <span class="meta" style="margin:0">💬 <span class="num-comentarios">0</span> comentarios</span>
+  </div>
+  <div class="comentarios">
+    <div class="lista-comentarios"></div>
+    <form class="form-comentario" style="margin-top:.8rem">
+      <div class="campo"><label for="n-meliferas">Tu nombre</label><input type="text" id="n-meliferas" name="nombre" maxlength="40" required></div>
+      <div class="campo"><label for="t-meliferas">Tu comentario</label><textarea id="t-meliferas" name="texto" style="min-height:90px" maxlength="600" required></textarea></div>
+      <button class="btn" type="submit">Comentar</button>
+    </form>
+  </div>
+</article>
+<article class="entrada" data-id="huerto" data-categoria="accion">
+  <div class="meta"><span class="chip">Acción</span>5 de noviembre de 2026</div>
+  <h2>Cómo empezar un huerto de plantas nativas en tu patio</h2>
+  <p>Una guía sencilla para sumar tu granito de arena al ODS 15 sin salir de casa.</p>
+  <details>
+    <summary>Leer artículo completo</summary>
+    <div class="cuerpo"><p>Un patio con especies nativas necesita menos agua, menos cuidados y recibe más fauna local. Es una de las acciones más simples para aportar a la conservación.</p>
+  <ul><li><strong>Elige especies de la región:</strong> chaya, orégano, ramón, chaká, ts’iits’ilche’ y plantas de flor para mariposas.</li><li><strong>Aprovecha el clima:</strong> planta al inicio de las lluvias para que arraiguen sin riego intensivo.</li><li><strong>Cubre el suelo</strong> con hojarasca para conservar la humedad.</li><li><strong>Consigue plantas</strong> en viveros locales o intercambios; no extraigas ejemplares del monte.</li><li><strong>Evita especies invasoras</strong> que desplazan a las nativas.</li></ul>
+  <p>Cuéntanos en los comentarios qué plantas tienes en tu patio.</p></div>
+  </details>
+  <div class="pie-entrada">
+    <button class="like" type="button" aria-pressed="false">🌱 Me gusta · <span class="num-likes">21</span></button>
+    <span class="meta" style="margin:0">💬 <span class="num-comentarios">0</span> comentarios</span>
+  </div>
+  <div class="comentarios">
+    <div class="lista-comentarios"></div>
+    <form class="form-comentario" style="margin-top:.8rem">
+      <div class="campo"><label for="n-huerto">Tu nombre</label><input type="text" id="n-huerto" name="nombre" maxlength="40" required></div>
+      <div class="campo"><label for="t-huerto">Tu comentario</label><textarea id="t-huerto" name="texto" style="min-height:90px" maxlength="600" required></textarea></div>
+      <button class="btn" type="submit">Comentar</button>
+    </form>
+  </div>
+</article>
+    <p class="sin-resultados">No encontramos artículos con ese filtro. Prueba otra palabra. 🌾</p>
+    <div class="aviso">Los comentarios se guardan solo en tu navegador. Para tener conversaciones públicas entre lectores, consulta el README (opción Giscus).</div>
+  </div>
+</section>
+
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="cols">
+      <div>
+        <strong style="font-family:Georgia,serif;font-size:1.2rem">Raíces de Yucatán</strong>
+        <p>Herbolaria y vegetación de la península, al servicio del ODS 15: Vida de ecosistemas terrestres.</p>
+      </div>
+      <div>
+        <strong>Explora</strong>
+        <ul><li><a href="index.html">Inicio</a></li><li><a href="blog.html">Blog</a></li><li><a href="newsletter.html">Newsletter</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+      </div>
+      <div>
+        <strong>Recursos</strong>
+        <ul>
+          <li><a href="https://sdgs.un.org/es/goals/goal15" target="_blank" rel="noopener">ODS 15 (ONU)</a></li>
+          <li><a href="https://www.gob.mx/conanp" target="_blank" rel="noopener">CONANP México</a></li>
+        </ul>
+      </div>
+    </div>
+    <small>© <span id="anio">2026</span> Raíces de Yucatán · Contenido informativo, no sustituye la consulta médica.</small>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
